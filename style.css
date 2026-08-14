@@ -1,0 +1,111 @@
+html {
+  box-sizing: border-box;
+}
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: MD Primer Bold, Rubik, Lato, Lucida Grande, Lucida Sans Unicode, Tahoma, Sans-Serif;
+  background: linear-gradient(135deg, #ff6347 0%, #228b22 100%);
+  min-height: 100vh; /* Garante que o fundo cubra a tela toda */
+}
+
+img {
+  width: 200px;
+  height: 200px;
+  border-radius: 20%;
+  object-fit: cover;
+}
+
+h1{
+  color: aliceblue;
+  font-size: 50px;
+}
+
+h2{
+  color: aliceblue;
+  font-size: 40px;
+}
+
+h3{
+  color: aliceblue;
+  font-size: 30px;
+}
+
+h4{
+  color: aliceblue;
+  font-size: 20px;
+}
+
+ul{
+  color: aliceblue;
+  font-size: 15px;
+}
+
+ol{
+  color: aliceblue;
+  font-size: 15px;
+}
+
+p{
+  color: aliceblue;
+  font-size: 20px;
+}
+
+span{
+  color: rgb(85, 10, 197);
+  font-size: 25px;
+}
+
+.father{
+  display: grid; /* Alinha os elementos filhos em linha */
+  gap: 20px; /* Espaçamento entre os elementos */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Cria colunas responsivas */
+  margin: 20px; /* Espaçamento em torno do container */
+
+}
+
+.son1 a{
+  display: block;
+  width: fit-content;
+        
+}
+
+.recipe-macarronada{
+  margin-bottom: -80px;
+}
+
+.recipe-bolo_de_cenoura{
+  margin-bottom: -80px;
+  margin-left: 40px;
+}
+
+.recipe-lasanha{
+  margin-left: 80px;
+}
+
+.titulo-receita{
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.25); /* Branco com 25% de opacidade */
+  backdrop-filter: blur(10px);                  /* Efeito de desfoque no fundo */
+  border: 1px solid rgba(255, 255, 255, 0.3);   /* Borda fina reflexiva */
+  border-radius: 12px;      
+  margin-bottom: 20px;
+}  
+
+.conteudo{
+  display: flex;
+  align-items: center;
+  
+}
+
+.imagem-receita{
+  margin: 20px;
+}
+
+.descricao-receita{
+  margin: 20px;
+}
